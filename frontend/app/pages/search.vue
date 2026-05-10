@@ -58,5 +58,20 @@
 
 <!-- CSS -->
 <style>
+    h1 {
+        text-align:center;
+    }
+    input {
+        padding:10px;
+        border-radius:20px;
+        text-align:center;
+        margin:20px
+    }
 
+    section {
+        display:grid;
+        grid-template-columns: 1fr 1fr;
+        gap:20px;
+        margin-top: 20px;;
+    }
 </style>

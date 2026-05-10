@@ -5,17 +5,19 @@
     <div id="main">
         <h1>Everything Music - Blog</h1>
 
-        <!-- filter -->
-        <label>Filter by category</label>
+        <div class="filter">
+            <!-- filter -->
+            <label>Filter by category</label>
 
-        <!-- dropdown -->
-        <select v-model="selectedCategory">
-            <option value="">All</option>
+            <!-- dropdown -->
+            <select v-model="selectedCategory">
+                <option value="">All</option>
 
-            <option v-for="category in categories" :key="category" :value="category">
-                {{ category }}
-            </option>
-        </select>
+                <option v-for="category in categories" :key="category" :value="category">
+                    {{ category }}
+                </option>
+            </select>
+        </div>
 
         <section>
             <!-- <article v-for="post in filteredPosts" :key="post.id">
@@ -77,5 +79,18 @@
 
 <!-- CSS -->
 <style>
+    section {
+        display:grid;
+        grid-template-columns: 1fr 1fr;
+        gap:20px;
+        margin-top: 20px;;
+    }
 
+    h1 {
+        text-align:center;
+    }
+
+    .filter {
+        margin: 20px;
+    }
 </style>

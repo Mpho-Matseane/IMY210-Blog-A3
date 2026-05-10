@@ -48,6 +48,11 @@
 </script>
 
 <!-- CSS -->
-<style>
-
+<style scoped>
+    article {
+        padding:40px 20px;
+        margin: 20px;
+        background-color:rgb(22, 22, 22);
+        color:#ddd;
+    }
 </style>

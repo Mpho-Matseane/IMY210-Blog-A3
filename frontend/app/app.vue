@@ -21,11 +21,18 @@
 <style>
   #Body {
     font-family:Arial, Helvetica, sans-serif;
+    color:aliceblue;
+    background-color:#0e0d0d;
+    padding:20px
+  }
+
+  body {
+    margin:0px
   }
 
   nav {
     padding: 15px;
-    background-color:#0e0d0d;
+    background-color:rgb(28, 148, 228);
     border-radius: 20px;
   }
 
