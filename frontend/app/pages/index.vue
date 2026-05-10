@@ -18,7 +18,7 @@
         </select>
 
         <section>
-            <article v-for="post in filteredPosts" :key="post.id">
+            <!-- <article v-for="post in filteredPosts" :key="post.id">
                 <h2>{{ post.title }}</h2>
 
                 <p>Author: {{ post.author }}</p>
@@ -27,7 +27,10 @@
 
                 <NuxtLink :to=" '/blog/' + post.documentId">Read more</NuxtLink>
 
-            </article>
+            </article> -->
+
+            <!-- Component -->
+            <BlogCard v-for="post in filteredPosts" :key="post.id" :post="post" :showSnippet="true"/>
         </section>
     </div>
 </template>
@@ -69,7 +72,7 @@
 
         return content.substring(0, 100)
     }
-    
+
 </script>
 
 <!-- CSS -->

@@ -9,7 +9,7 @@
         <input v-model="searchedText" type="text" placeholder="search by title or author">
 
         <section>
-            <article v-for="post in searchedPosts" :key="post.id">
+            <!-- <article v-for="post in searchedPosts" :key="post.id">
                 <h2>{{ post.title }}</h2>
 
                 <p>Author: {{ post.author }}</p>
@@ -17,7 +17,10 @@
 
                 <NuxtLink :to=" '/blog/' + post.documentId">Read more</NuxtLink>
 
-            </article>
+            </article> -->
+
+            <!-- Component -->
+             <BlogCard v-for="post in searchedPosts" :key="post.id" :post="post" :showSnippet="false"/>
         </section>
     </div>
 </template>
