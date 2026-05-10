@@ -1,0 +1,10 @@
+node_modules
+.env
+.output
+.nuxt
+dist
+build
+.cache
+.tmp
+.history
+.DS_Store
