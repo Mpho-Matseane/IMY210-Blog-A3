@@ -11,9 +11,8 @@
                 <p>Author: {{ post.author }}</p>
                 <p>Category: {{ post.category }}</p>
                 
-                <div class="content-area">
-                    <p>{{post.content}}</p>
-                </div>
+                <!-- display markdown content as proper HTML -->
+                <div v-html="renderedContent"></div>
             </article>
 
             <p v-else>Loading post...</p>
@@ -23,7 +22,8 @@
 
 <!-- Javascript -->
 <script setup>
-    import {ref, onMounted} from 'vue'
+    import {ref, computed, onMounted} from 'vue'
+    import {marked} from 'marked'
 
     const route = useRoute()
     const post = ref(null)
@@ -38,6 +38,12 @@
         } catch(err) {
             console.log(err)
         }
+    })
+
+    const renderedContent = computed(() => {
+        if (!post.value || !post.value.content) {
+            return ''
+        } return marked(post.value.content)
     })
 </script>
 
